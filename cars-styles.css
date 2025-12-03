@@ -1,0 +1,261 @@
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f5f5f5;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* Header Styles */
+header {
+    background-color: #222;
+    color: white;
+    padding: 20px 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.logo h1 {
+    font-size: 1.8rem;
+}
+
+.logo i {
+    color: #ff2e00;
+    margin-right: 10px;
+    font-size: 1.5rem;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+nav li {
+    margin-right: 20px;
+    margin-bottom: 5px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 3px;
+    transition: background-color 0.3s;
+}
+
+nav a:hover {
+    background-color: #444;
+}
+
+/* Main Content Styles */
+main {
+    padding: 30px 0;
+}
+
+.intro {
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    margin-bottom: 40px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+.intro h2 {
+    color: #222;
+    margin-bottom: 15px;
+    font-size: 2rem;
+}
+
+.intro p {
+    font-size: 1.1rem;
+    color: #555;
+}
+
+/* Car Section Styles */
+.car-section {
+    background-color: white;
+    border-radius: 8px;
+    margin-bottom: 40px;
+    padding: 25px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+.car-header {
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #eee;
+}
+
+.car-header h2 {
+    color: #222;
+    font-size: 1.8rem;
+}
+
+.subtitle {
+    color: #777;
+    font-style: italic;
+    margin-top: 5px;
+}
+
+.car-content {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.car-image {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 6px;
+}
+
+.car-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 0.5s;
+}
+
+.car-image img:hover {
+    transform: scale(1.03);
+}
+
+.car-details h3 {
+    color: #333;
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+}
+
+.car-details ul {
+    list-style-position: inside;
+    margin-bottom: 20px;
+}
+
+.car-details li {
+    margin-bottom: 10px;
+    padding-left: 10px;
+}
+
+.car-details p {
+    color: #555;
+    line-height: 1.7;
+}
+
+/* Specific car color accents */
+#hellcat {
+    border-left: 5px solid #c00;
+}
+
+#bmw {
+    border-left: 5px solid #0066b1;
+}
+
+#audi {
+    border-left: 5px solid #c00;
+}
+
+/* Comparison Table Styles */
+.comparison {
+    background-color: white;
+    border-radius: 8px;
+    padding: 25px;
+    margin-top: 30px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+.comparison h2 {
+    color: #222;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table th, table td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+table th {
+    background-color: #f8f8f8;
+    font-weight: bold;
+    color: #333;
+}
+
+table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+table tr:hover {
+    background-color: #f0f0f0;
+}
+
+/* Footer Styles */
+footer {
+    background-color: #222;
+    color: white;
+    padding: 25px 0;
+    margin-top: 50px;
+    text-align: center;
+}
+
+footer p {
+    margin-bottom: 10px;
+}
+
+.footer-note {
+    font-size: 0.9rem;
+    color: #aaa;
+}
+
+/* Responsive Design */
+@media (min-width: 768px) {
+    .logo {
+        margin-bottom: 0;
+    }
+    
+    header .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    
+    .car-content {
+        flex-direction: row;
+        align-items: flex-start;
+    }
+    
+    .car-image {
+        width: 50%;
+    }
+    
+    .car-details {
+        width: 50%;
+        padding-left: 25px;
+    }
+}
